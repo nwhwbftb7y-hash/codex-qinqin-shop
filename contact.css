@@ -1,0 +1,83 @@
+.brand strong {
+  white-space: nowrap;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.contact-options {
+  position: relative;
+  padding: 26px 36px;
+  background: #f8f4ee;
+  color: var(--ink);
+}
+
+.contact-options article {
+  display: grid;
+  grid-template-columns: 30px 55px 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 19px 0;
+  border-bottom: 1px solid #ddd2c9;
+}
+
+.contact-options article > span {
+  align-self: start;
+  color: #ad9b92;
+  font: 9px "Playfair Display", serif;
+}
+
+.contact-symbol {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #c9b8ae;
+  border-radius: 50%;
+  color: var(--wine);
+  font: 18px "Noto Serif SC", serif;
+}
+
+.contact-options small {
+  color: var(--rose);
+  font: 7px "Playfair Display", serif;
+  letter-spacing: 2px;
+}
+
+.contact-options h3 {
+  margin: 3px 0 5px;
+  font: 500 16px "Noto Serif SC", serif;
+  letter-spacing: 2px;
+}
+
+.contact-options p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.contact-options .contact-tip {
+  margin-top: 17px;
+  color: #a7978f;
+  font-size: 8px;
+  text-align: center;
+}
+
+.contact-details strong {
+  font-family: "Noto Serif SC", serif;
+  font-size: 25px;
+}
+
+.stats strong { min-height: 42px; }
+
+@media (max-width: 900px) {
+  .contact-options { max-width: 560px; }
+  .brand strong { font-size: 14px; }
+}
+
+@media (max-width: 560px) {
+  .brand strong { font-size: 13px; letter-spacing: 1px; }
+  .brand small { letter-spacing: 1.4px; }
+  .contact-options { padding: 20px; }
+  .contact-options article { grid-template-columns: 24px 46px 1fr; gap: 10px; }
+  .contact-symbol { width: 42px; height: 42px; }
+}
